@@ -1,0 +1,51 @@
+{
+  "name": "dsh-plugin-plain-language",
+  "version": "1.3.0",
+  "description": "Improves every answer with a plain-language, human-touch style: a global system-prompt section that talks like a sharp friend, cuts filler and jargon, asks targeted questions when a wish is vague, and works toward the result the user actually wants.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "assets",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "system-prompt",
+    "plain-language",
+    "human-touch",
+    "accessibility",
+    "end-user-documentation"
+  ],
+  "license": "MIT",
+  "author": "mingli2026",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mingli2026/dsh-plugin-plain-language.git"
+  },
+  "homepage": "https://github.com/mingli2026/dsh-plugin-plain-language#readme",
+  "bugs": {
+    "url": "https://github.com/mingli2026/dsh-plugin-plain-language/issues"
+  },
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

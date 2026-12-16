@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plain language with human touch and taste",
+    "description": "Makes every conversation plain-language by default, with nothing to invoke. Answers lead with the conclusion or the next step, skip filler and corporate jargon, add a little everyday spoken language, and talk like a sharp friend who understands what you meant. When a wish is half-formed, it restates the goal, asks the most important questions with a guess attached, and works toward the result you actually want, adding small thoughtful touches that serve that result. A global system-prompt section applies it to every conversation, preset, and subagent. Code, commands, file paths, error text, and on-screen labels stay verbatim, and risk warnings are never dropped. Turning this bundle off restores the usual answers.",
+    "detail": "docs/DETAIL.md"
+  }
+}
